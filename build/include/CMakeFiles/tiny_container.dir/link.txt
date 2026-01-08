@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/tiny_container.dir/main.cpp.o CMakeFiles/tiny_container.dir/tiny_container.cpp.o -o /home/hasan/tiny_container/bin/tiny_container 
